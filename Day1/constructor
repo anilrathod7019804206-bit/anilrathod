@@ -1,0 +1,38 @@
+#include<iostream>
+using namespace std;
+
+class bank{}
+    
+
+private:
+string username;
+string password;
+
+public:
+
+void set username(string name)
+{
+    
+
+user name = nname
+    }
+
+void set passoward(string name)
+{
+    user passoward = pass
+
+};
+string getusername()
+{
+    return username;
+
+}
+
+string getpassword()
+{
+    return password;
+}
+int main(){
+    bank b;
+    b.setusername ("anil@gemail.com");
+}b.setpassowrd(1234);
